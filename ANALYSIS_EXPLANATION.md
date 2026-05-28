@@ -97,7 +97,7 @@
 
 \---
 
-### `wet\_fraction.py`
+### `Low-elevation_fraction.py`
 
 计算每帧每一列中低于中位数高程的像素占比（low-elevation fraction），生成时空热力图和三区域曲线。这衡量的是高程分布，不是水域面积。
 
